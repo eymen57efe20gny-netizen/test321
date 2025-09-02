@@ -1,0 +1,47 @@
+.posts{
+  flex: 9;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.posts .post{
+  width: 100%;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.posts h6{
+  font-family: 'Pacifico', cursive;
+  font-size: 25px;
+}
+.posts img{
+  border-radius: 20px;
+  margin-bottom: 5px;
+  height: 300px;
+  object-fit: cover;
+}
+.posts p{
+  font-family: 'Alfa Slab One', serif;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-height: 20px;
+}
+.posts .authorAndDate{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+.posts .authorAndDate span:nth-child(1){
+  font-family: 'Pacifico', cursive;
+  font-weight: 700;
+}
+
+.posts .authorAndDate span:nth-child(2){
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+}

@@ -1,0 +1,50 @@
+.sidebar{
+    flex: 3;
+    padding: 0px 20px;
+}
+.sidebar .area{
+    padding: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+.sidebar h5{
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+.sidebar h5::after{
+    content: '';
+    width: 50%;
+    height: 2px;
+    background-color: black;
+    position:absolute;
+    bottom: 0;
+}
+.sidebar img{
+    padding: 5px;
+    border-radius: 15px;
+}
+.sidebar .categories{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.sidebar .categories .span{
+    width: 50%;
+    display: block;
+    cursor: pointer;
+}
+.sidebar a{
+    font-family: 'Josefin Sans', sans-serif;
+    display: block;
+    padding: 3px;
+    margin-bottom: 5px;
+    background-color: whitesmoke;
+    font-size: 20px;
+}
